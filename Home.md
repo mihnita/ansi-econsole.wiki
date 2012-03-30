@@ -1,0 +1,1 @@
+Welcome to the ansi-econsole wiki!
