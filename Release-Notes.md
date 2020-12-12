@@ -6,7 +6,7 @@
 * **Change:** Use a combo-box for palettes (less space)
 * **Performance:**
   * Get parent only once (tiny optimization)
-  * Add p2.index to the site (faster install)
+  * Add `p2.index` to the site (faster install)
 * **Code cleanups:**
   * Disabled warning: missing `javadoc` on public methods
   * Remove unused include
