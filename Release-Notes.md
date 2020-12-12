@@ -1,5 +1,3 @@
-# Release notes
-
 ## v1.4.3.202012111715
 
 * **Feature:** Check and warn about console settings that I know are bad for performance.  
