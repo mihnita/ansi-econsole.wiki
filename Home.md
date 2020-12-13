@@ -81,15 +81,19 @@ But if you notice some glaring differences, let me know and I will try to do som
 If something does not seem to work, try running this before anything else (in Java):
 
 ```
-public class HelloColor {
-  public static void main(String [] args) {
-    System.out.println("Hello \u001b[1;31mred\u001b[0m world!");
-  }
-}
+System.out.println("Hello \u001b[1;31mred\u001b[0m world!");
+```
+Or C:
+```
+printf("Hello \x1b[91mred\x1b[m world!");
+```
+or C++
+```
+cout << "Hello \x1b[91mred\x1b[m world!" << endl; // prints Hello red world!
 ```
 
 The result should be something like this:  
-Hello <span color="red">red</span> world!
+Hello <span color="#f00">red</span> world!
 
 ## Note for `jansi`
 
