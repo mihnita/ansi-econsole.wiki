@@ -17,7 +17,7 @@ Help --> Eclipse Marketplace --> search for ANSI and install.
 
 If you don’t have access to the Maketplace then you will have to add the install website “by hand”:  
 To install the plugin in Eclipse select Help -> Install New Software… and click “Add…” to add the following URL:
-http://www.mihai-nita.net/eclipse
+`http://www.mihai-nita.net/eclipse`
 
 ![Dialog to Add install repository](AddRepo.png)
 
