@@ -78,22 +78,23 @@ But if you notice some glaring differences, let me know and I will try to do som
 
 ## Quick test
 
-If something does not seem to work, try running this before anything else (in Java):
+If something does not seem to work, try running as simple "Hello world" test.
 
-```
+**Java:**
+```java
 System.out.println("Hello \u001b[1;31mred\u001b[0m world!");
 ```
-Or C:
-```
+**Or C:**
+```c
 printf("Hello \x1b[91mred\x1b[m world!");
 ```
-or C++
-```
+**Or C++:**
+```cpp
 cout << "Hello \x1b[91mred\x1b[m world!" << endl; // prints Hello red world!
 ```
 
 The result should be something like this:  
-Hello <span color="#f00">red</span> world!
+![Output showing "Hello red world"](HelloWorld.png)
 
 ## Note for `jansi`
 
