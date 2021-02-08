@@ -1,3 +1,27 @@
+## v1.4.4.202102040736
+
+* Feature (issue #58): Add sources to feature and publish to site
+* Feature (issue #46): access the preference page from icons
+* Fixed issue #57: Use a toggle button instead of a push button for enable/disable
+* Fixed issue #52: Fix icon background (white dots)
+* Fixed issue #46: Quickly access the preferences from the icons? #46
+* Fixed issue #45: The icon is always enabled at startup, even if the plugin is disabled
+* Add links to my web site, GitHub, Eclipse Marketplace
+* Development:
+  * Automates the build and release process (using maven & tycho for everything)
+  * Enabled CodeQL Analysis (because now I can build in command line, so CI works)
+  * Remove support for building anything older than Neon (4.6, Jun 2016), requires JDK/JRE 8 or newer
+  * Created SECURITY.md
+
+In order to fix issue #45 I had to migrate from `org.eclipse.jface.action` (deprecated) to `org.eclipse.core.commands`,
+which is something I wanted to do for a long time.
+
+This (and #57) forced me into giving up control on the toggle colors (enabled / disabled).
+Eclipse controls that now, and I don't like the result.
+The toggle states are more difficult to distinguish, especially with the Dark theme.
+But this is the Eclipse style, and it is used for all other buttons.
+I've spent countless hours tweaking the colors, trying to make the difference more visible.
+
 ## v1.4.3.202012111715
 
 * **Feature:** Check and warn about console settings that I know are bad for performance.  
