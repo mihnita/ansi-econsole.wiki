@@ -19,7 +19,7 @@ If you don’t have access to the Marketplace then you will have to add the inst
 To install the plugin in Eclipse select Help -> Install New Software… and click “Add…” to add the following URL:  
 `http://www.mihai-nita.net/eclipse`
 
-![Dialog to Add install repository | height = 100px](AddRepo.png)
+![Dialog to Add install repository](AddRepo.png)
 
 You can then select the site in the “Work with” list and continue the installation like with any other plugin.
 
