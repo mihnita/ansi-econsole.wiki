@@ -7,10 +7,9 @@ But is also works if you output escape sequences directly from Java. Or from Per
 
 ## Screenshots
 
-| Text attributes and colors | Red for `stderror`, and links in exceptions | True-color |
-|-|-|-|
 | [ ![Output showing a matrix with many text attributes and colors](AECSample_th.jpg) ](AECSample.jpg) | [ ![Output showing red for stderror, and links in exceptions](LinksAndStdErr_th.jpg) ](LinksAndStdErr.jpg) | [ ![Output showing a true-color rendering of Mona Lisa](TrueColor_th.jpg) ](TrueColor.jpg) |
-
+|-|-|-|
+| Text attributes and colors | Red for `stderror`, and links in exceptions | True-color |
 
 ## Installation
 
