@@ -1,3 +1,11 @@
+## 1.4.5.202111252246
+
+* Previous fix incorrect, introduced [new bug, #68](https://github.com/mihnita/ansi-econsole/issues/68)
+
+## 1.4.5.202111240049
+
+* Fix for [issue #65](https://github.com/mihnita/ansi-econsole/issues/65), copy without escape char not working
+
 ## v1.4.4.202102040736
 
 * Feature ([issues #58](https://github.com/mihnita/ansi-econsole/issues/58)): Add sources to feature and publish to site
