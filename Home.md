@@ -17,7 +17,7 @@ Help --> Eclipse Marketplace --> search for ANSI and install.
 
 If you don’t have access to the Marketplace then you will have to add the install website “by hand”:  
 To install the plugin in Eclipse select Help -> Install New Software… and click “Add…” to add the following URL:  
-`http://www.mihai-nita.net/eclipse`
+`https://www.mihai-nita.net/eclipse`
 
 ![Dialog to Add install repository](AddRepo.png)
 
@@ -30,7 +30,7 @@ So no cursor movements, clear screen, etc.
 
 OK, so what CAN it do, you will ask.
 
-From the “SGR (Select Graphic Rendition) parameters” table at http://en.wikipedia.org/wiki/ANSI_escape_code it can handle the following subset:
+From the “SGR (Select Graphic Rendition) parameters” table at https://en.wikipedia.org/wiki/ANSI_escape_code it can handle the following subset:
 
     0 – Reset / Normal
     1 – Bold: treated as intensity under Windows console, user option in this plugin)
@@ -113,7 +113,7 @@ To report issues: https://github.com/mihnita/ansi-econsole/issues
 
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License.
 
-You may obtain a copy of the License at http://www.apache.org/licenses/LICENSE-2.0
+You may obtain a copy of the License at https://www.apache.org/licenses/LICENSE-2.0
 
 *Unless required by applicable law or agreed to in writing, software
 distributed under the License is distributed on an "AS IS" BASIS,
