@@ -1,6 +1,6 @@
 ## 1.4.5.202111252246
 
-* Previous fix incorrect, introduced [new bug, #68](https://github.com/mihnita/ansi-econsole/issues/68)
+* Previous fix incorrect, introduced [new bug, #68](https://github.com/mihnita/ansi-econsole/issues/68). This fixes it.
 
 ## 1.4.5.202111240049
 
