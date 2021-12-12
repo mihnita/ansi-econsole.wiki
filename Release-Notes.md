@@ -1,3 +1,19 @@
+## 1.4.6.202112080311
+
+Copy to clipboard also stores RTF format, not only plain text.
+
+That way one can paste in editors that support styled text and preserve the attributes.
+This is also what copy from the code panel does.  
+
+Must editors that support styled text have a "Paste as plain text" option.  
+But if you don't like this behavior you can disable it in the plugin options.
+
+It works in MS Word and PowerPoint (desktop), WordPad, TextEdit (macos), LibreOffice (Linux).  
+It does not work too well in browser based applications.  
+Would probably need HTML format in the clipboard, but Eclipse can't do it.
+
+Anyway... Let's see how it goes :-)
+
 ## 1.4.5.202111252246
 
 * Previous fix incorrect, introduced [new bug, #68](https://github.com/mihnita/ansi-econsole/issues/68). This fixes it.
