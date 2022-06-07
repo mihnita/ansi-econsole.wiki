@@ -48,10 +48,10 @@ From the “SGR (Select Graphic Rendition) parameters” table at https://en.wik
     28 – Conceal off
     29 – Crossed-out off
     30-37 – Set text color
-    38 – Set xterm-256 text color
+    38 – Set xterm-256 text color (38;5;n) or true color (38;2;r;g;b)
     39 – Default text color
     40-47 – Set background color
-    48 – Set xterm-256 background color
+    48 – Set xterm-256 background color (48;5;n) or true color (48;2;r;g;b)
     49 – Default background color
     51 – Framed
     54 – Framed off
