@@ -1,3 +1,17 @@
+## 1.4.7.202206130310
+
+* New feature: Force maven color.  
+  This is the same functionality implemented by the ["M2E Chromatic"](https://marketplace.eclipse.org/content/m2e-chromatic) plugin  
+  (which is not needed anymore, so you should uninstall it)
+* Dual license under ["Eclipse Public License - v 2.0"](https://www.eclipse.org/legal/epl-2.0/)
+  & ["Apache License, Version 2.0"](https://www.apache.org/licenses/LICENSE-2.0), issue #70
+* Fix for issue #75: CDT default colors are lost
+* Fix for issue #73: Parameter default values are not recognized  
+  Empty `;;` means `0` (reset), for example `\33[38;2;;255;m` == `\33[38;2;0;255;m`
+* Fix for issue #50: C/C++ compiler output is colored only for a single project  
+  Thanks to [Ruslan Sabirov](https://github.com/hititipi).
+
+
 ## 1.4.6.202112080311
 
 Copy to clipboard also stores RTF format, not only plain text.
