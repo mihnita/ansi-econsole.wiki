@@ -1,3 +1,10 @@
+## 1.4.7.202207301915
+
+* Make org.eclipse.m2e.launching dependency optional (thanks Sebastian Thomschke)
+* Eliminate unnecessary loop
+* Add license header to all source files
+* Code style improvements
+
 ## 1.4.7.202206130310
 
 * New feature: Force maven color.  
