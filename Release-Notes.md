@@ -1,3 +1,7 @@
+## 1.4.8.202208270854
+
+* Detect Eclipse 2022-09, warn, and disable itself (issue #83)
+
 ## 1.4.7.202207301915
 
 * Make org.eclipse.m2e.launching dependency optional (thanks Sebastian Thomschke)
@@ -17,7 +21,6 @@
   Empty `;;` means `0` (reset), for example `\33[38;2;;255;m` == `\33[38;2;0;255;m`
 * Fix for [issue #50](https://github.com/mihnita/ansi-econsole/issues/50): C/C++ compiler output is colored only for a single project  
   Thanks to [Ruslan Sabirov](https://github.com/hititipi).
-
 
 ## 1.4.6.202112080311
 
