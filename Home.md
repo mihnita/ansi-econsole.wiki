@@ -1,3 +1,10 @@
+## This plugin is not needed starting with Eclipse 2022-09 (4.25)
+
+From Eclipse 2022-09 the official Eclipse Console supports ANSI escape sequences:
+https://www.eclipse.org/eclipse/news/4.25/platform.php#debug-ansi-support
+
+I will keep this plugin up and running for older Eclipse versions, until the number of downloads trickes down to almost nothing.
+
 ## What it does
 
 This Eclipse plugin interprets the ANSI escape sequences to color the console output.  
